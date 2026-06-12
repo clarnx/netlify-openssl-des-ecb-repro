@@ -81,10 +81,13 @@ export default function Home() {
       )}
 
       <p style={{ marginTop: "1.5rem", color: "#666" }}>
-        Raw JSON:{" "}
-        <a href="/api/crypto-test" target="_blank" rel="noreferrer">
-          /api/crypto-test
-        </a>
+        <a href="/api/crypto-test" target="_blank" rel="noreferrer">/api/crypto-test</a>
+        {" · "}
+        <a href="/api/refid?nativeOnly=1" target="_blank" rel="noreferrer">/api/refid?nativeOnly=1</a> (scandic error pattern)
+        {" · "}
+        <a href="/api/refid?forge=1" target="_blank" rel="noreferrer">/api/refid?forge=1</a> (app workaround)
+        {" · "}
+        <a href="/refid-test">/refid-test</a> (SSR)
       </p>
     </main>
   );
